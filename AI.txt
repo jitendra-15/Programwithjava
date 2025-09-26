@@ -1,0 +1,123 @@
+AI - It is a branch of computer science by which we can create intelligent machines which can behave like a human, think like humans, and able to make decisions.
+
+AI Goals - 
+   * Replicate human intelligence
+   * Solve Knowledge-intensive tasks
+   * An intelligent connection of perception and action
+   * Building a machine which can perform tasks that requires human intelligence 
+   * Creating some system which can exhibit intelligent behavior, learn new things by itself,          demonstrate, explain, and can advise to its user.
+
+Advantages - 
+   * High Accuracy with less errors
+   * High-Speed   
+   * High reliability
+   * Useful for risky areas
+   * Digital Assistant
+   * Useful as a public utility
+
+Disadvantages - 
+   * High Cost
+   * Can't think out of the box
+   * No feelings and emotions
+   * Increase dependency on machines
+   * No Original Creativity
+
+Types Of AI -   
+  
+(TYPE-1 AI)
+1) Narrow AI -  
+   - Narrow AI is a type of AI which is able to perform a dedicated task with intelligence.The most common and currently available AI is Narrow AI in the world of Artificial Intelligence.
+   - Narrow AI cannot perform beyond its field or limitations, as it is only trained for one specific task. Hence it is also termed as weak AI. Narrow AI can fail in unpredictable ways if it goes beyond its limits.
+ 
+2) General AI - 
+   - General AI is a type of intelligence which could perform any intellectual task with efficiency like a human.
+   - The idea behind the general AI to make such a system which could be smarter and think like a human by its own.
+   - The worldwide researchers are now focused on developing machines with General AI.
+
+3) Super AI - 
+   - Super AI is a level of Intelligence of Systems at which machines could surpass human intelligence, and can perform any task better than human with cognitive properties. It is an outcome of general AI.
+   - Some key characteristics of strong AI include capability include the ability to think, to reason,solve the puzzle, make judgments, plan, learn, and communicate by its own.
+
+(TYPE-2 AI)
+4) Reactive Machines - 
+   - Purely reactive machines are the most basic types of Artificial Intelligence.
+   - Such AI systems do not store memories or past experiences for future actions.
+   - These machines only focus on current scenarios and react on it as per possible best action.
+
+5) Limited memory - 
+   - Limited memory machines can store past experiences or some data for a short period of time.
+   - These machines can use stored data for a limited time period only.
+
+6) Theory of Mind - 
+   - Theory of Mind AI should understand the human emotions, people, beliefs, and be able to interact socially like humans.
+   - This type of AI machines are still not developed, but researchers are making lots of efforts and improvement for developing such AI machines.
+
+7) Self-Awareness - 
+   - Self-awareness AI is the future of Artificial Intelligence. These machines will be super intelligent, and will have their own consciousness, sentiments, and self-awareness.
+   - These machines will be smarter than human mind.
+
+
+Agent - 
+   - An agent can be anything that perceiveits environment through sensors and act upon that environment through actuators. 
+   - An Agent runs in the cycle of perceiving, thinking, and acting.
+   - An agent can be:
+	* Human-Agent : 
+		A human agent has eyes, ears, and other organs which work for sensors and hand, legs, vocal tract work for actuators.
+	* Robotic Agent: 
+		A robotic agent can have cameras, infrared range finder, NLP for sensors and various motors for actuators.
+	* Software Agent: 
+		Software agent can have keystrokes, file contents as sensory input and act on those inputs and display output on the screen.
+
+Sensor - 
+Sensor is a device which detects the change in the environment and sends the information to other electronic devices. An agent observes its environment through sensors.
+
+Actuators - 
+Actuators are the component of machines that converts energy into motion. The actuators are only responsible for moving and controlling a system. An actuator can be an electric motor, gears, rails, etc.
+
+Effectors - 
+Effectors are the devices which affect the environment. Effectors can be legs, wheels, arms, fingers, wings, fins, and display screen.
+
+Intelligent Agents -
+An intelligent agent is an autonomous entity which act upon an environment using sensors and actuators for achieving goals. An intelligent agent may learn from the environment to achieve their goals. A thermostat is an example of an intelligent agent.
+
+Following are the main four rules for an AI agent:
+
+Rule 1: An AI agent must have the ability to perceive the environment.
+Rule 2: The observation must be used to make decisions.
+Rule 3: Decision should result in an action.
+Rule 4: The action taken by an AI agent must be a rational action.
+
+Structure of an AI Agent - 
+
+   - The task of AI is to design an agent program which implements the agent function. The structure of an intelligent agent is a combination of architecture and agent program.
+   - It can be viewed as:      Agent = Architecture + Agent program  
+   - Following are the main three terms involved in the structure of an AI agent:
+	* Architecture - Architecture is machinery that an AI agent executes on.
+	* Agent Function - Agent function is used to map a percept to an action.
+	* Agent program - Agent program is an implementation of agent function. An agent program executes on the physical architecture to produce function f.
+
+
+PEAS Representation - 
+PEAS is a type of model on which an AI agent works upon. When we define an AI agent or rational agent, then we can group its properties under PEAS representation model. It is made up of four words:
+
+P: Performance measure              E: Environment
+A: Actuators                                      S: Sensors
+
+Agent Environment in AI - 
+An environment is everything in the world which surrounds the agent, but it is not a part of an agent itself. An environment can be described as a situation in which an agent is present.
+
+Features of Environment - 
+
+
+
+
+
+
+
+
+
+
+
+
+
+     
